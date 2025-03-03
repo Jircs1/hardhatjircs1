@@ -39,7 +39,7 @@
     "test": "mocha --recursive \"test/**/*.ts\" --exit"
   },
   "dependencies": {
-    "@ethersproject/abi": "^5.1.2",
+    "@ethersproject/abi": "^5.8.0",
     "@ethersproject/address": "^5.0.2",
     "cbor": "^8.1.0",
     "chalk": "^2.4.2",
